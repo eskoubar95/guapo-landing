@@ -1,0 +1,15 @@
+# OpenMemory - IDE/Assistant specific rules
+.cursor/rules/openmemory.mdc
+
+# Dependencies and build
+node_modules
+dist
+server-dist
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea
+.vscode
+*.log
